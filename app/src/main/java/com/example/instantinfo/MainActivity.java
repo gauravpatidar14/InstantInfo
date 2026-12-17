@@ -31,22 +31,21 @@ public class MainActivity extends Activity {
 
   public void prepareAllList() {
     String root = Environment.getExternalStorageDirectory() + "/instant_info_images/";
-    
-    Instant i3 = new Instant();
-    i3.setImagePath(root + "img03.jpg");
-    i3.setImageName("Dec 14,2026 7PM");
+    Instant i8 = new Instant(root + "img08.jpg", "Dec 16,2026 08:45PM");
+    allList.add(i8);
+    Instant i7 = new Instant(root + "img07.jpg", "Dec 16,2026 02:45PM");
+    allList.add(i7);
+    Instant i6 = new Instant(root + "img06.jpg", "Dec 16,2026 11:00AM");
+    allList.add(i6);
+    Instant i5 = new Instant(root + "img05.jpg", "Dec 15,2026");
+    allList.add(i5);
+    Instant i4 = new Instant(root + "img04.jpg", "Dec 15,2026 7PM");
+    allList.add(i4);
+    Instant i3 = new Instant(root + "img03.jpg", "Dec 14,2026 7PM");
     allList.add(i3);
-        Instant i2 = new Instant();
-    i2.setImagePath(root + "img02.jpg");
-    i2.setImageName("Dec 14,2026");
+    Instant i2 = new Instant(root + "img02.jpg", "Dec 14,2026");
     allList.add(i2);
-    Instant i0 = new Instant();
-    i0.setImagePath(root + "img00.jpg");
-    i0.setImageName("Dec 13,2026");
+    Instant i0 = new Instant(root + "img00.jpg", "Dec 13,2026");
     allList.add(i0);
-    Instant i1 = new Instant();
-    i1.setImagePath(root + "img01.jpg");
-    i1.setImageName("Dec 11,2026");
-    allList.add(i1);
   }
 }

@@ -4,6 +4,12 @@ public class Instant {
   private String fileImagePath;
   private String fileImageName;
 
+
+public Instant(String imagePath,String imageName){
+  this.fileImagePath=imagePath;
+  this.fileImageName=imageName;
+}
+
   public void setImagePath(String fileImagePath) {
     this.fileImagePath = fileImagePath;
   }
