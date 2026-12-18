@@ -105,10 +105,10 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_below="@id/tv"
+                    android:layout_below="@id/lay_comment"
                     android:textSize="14sp"
                     android:id="@+id/tv_comments_list"
-                    android:visibility="gone"
+                    android:visibility="visible"
                     android:textStyle="italic"
                     android:padding="8dp"
                     android:layout_marginLeft="12dp"

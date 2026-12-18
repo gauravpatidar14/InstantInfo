@@ -90,8 +90,14 @@ public class InstantInfoAdapter
       lay_comment = v.findViewById(R.id.lay_comment);
       ib_send_comment = v.findViewById(R.id.ib_send_comment);
       iv_comments.setOnClickListener(view -> {
+               int pos = getAdapterPosition();
+                       if(list.get(pos).getCommentList()!=null&&list.get(pos).getCommentList().size()>0){
+                        String allComments=fetchCommentFromList(pos);
+                         tv_comments_list.setText(allComments);
+                         tv_comments_list.setVisibility(View.VISIBLE);
+                       }
         iv_comments.setVisibility(View.INVISIBLE);
-        int pos = getAdapterPosition();
+
         if (pos != RecyclerView.NO_POSITION) {
           lay_comment.setVisibility(View.VISIBLE);
           ib_send_comment.setOnClickListener(new View.OnClickListener() {
@@ -142,7 +148,7 @@ public class InstantInfoAdapter
     StringBuilder sb = new StringBuilder();
     ArrayList<CommentModel> cl = list.get(pos).getCommentList();
     for (CommentModel cm : cl) {
-      sb.append(cm.getComment() + "•" + cm.getTimestamp() + "\n");
+      sb.append(cm.getComment() + " • " + cm.getTimestamp() + "\n");
     }
     return sb.toString();
   }
