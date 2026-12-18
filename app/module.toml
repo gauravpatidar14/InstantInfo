@@ -44,7 +44,7 @@ java = ["src/test/java", "src/test/kotlin"]
 resources = ["src/test/resources"]
 
 [dependencies]
-implementation = ["androidx.recyclerview:recyclerview:1.4.0", "androidx.cardview:cardview:1.0.0"]
+implementation = ["androidx.recyclerview:recyclerview:1.4.0", "androidx.cardview:cardview:1.0.0", "com.google.code.gson:gson:2.15.0"]
 
 [android]
 namespace = "com.example.instantinfo"
